@@ -1,1 +1,2 @@
-chaque commit nous fait avancer
+[feuture/slogan-b 931c136] creer v2 de slogan
+ 1 file changed, 1 insertion(+), 1 deletion(-)

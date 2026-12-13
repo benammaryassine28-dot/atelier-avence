@@ -1,1 +1,1 @@
-apprendre git
+chaque commit nous fait avancer
